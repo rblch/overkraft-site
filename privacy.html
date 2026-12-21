@@ -15,7 +15,7 @@
 <header class="site-header wrap"><a class="wordmark" href="./"><svg viewBox="0 0 100 84.1" fill="none" stroke="currentColor" stroke-width="19.4" stroke-linecap="round" aria-hidden="true"><path d="M9.7 74.4 23.1 43.0M36.0 74.3 56.1 26.8M62.8 74.3 90.3 9.7"/></svg> Overkraft</a></header>
 <main>
 <h1>Privacy policy</h1>
-<p>Effective date: <time datetime="2026-12-20">20 December 2026</time></p>
+<p>Effective date: <time datetime="2026-12-21">21 December 2026</time></p>
 <h2>Who we are</h2>
 <p>Overkraft is provided by Dacksy Labs UG (haftungsbeschränkt), Düsseldorfer Str. 14, 51063 Köln, Germany (“we”, “us”). We are responsible for the processing described here. Contact: <a href="mailto:info@dacksylabs.com">info@dacksylabs.com</a>.</p>
 <p>This policy covers the Overkraft app for iPhone, including its Live Activity, test versions distributed through Apple’s TestFlight, and the website overkraft.com.</p>
@@ -24,7 +24,6 @@
 <ul>
 <li><strong>No account, no tracking:</strong> Overkraft does not ask for your name or email, contains no advertising or analytics tools, and does not track you across apps or websites.</li>
 <li><strong>Apple Health and location stay on your device:</strong> we use them only inside the app, and only if you allow it.</li>
-<li><strong>Optional AI coach:</strong> only if you turn it on, Overkraft sends a summary of your training, without your name or contact details, to an AI provider, currently Anthropic, to generate coaching suggestions. See <a href="#ai-coach">AI coach</a>.</li>
 <li><strong>Apple:</strong> purchases, TestFlight and crash reports go through Apple, under Apple’s privacy policy.</li>
 </ul>
 <h2>Your training data</h2>
@@ -37,33 +36,13 @@
 <h2>Apple Health</h2>
 <p>Connecting Apple Health is optional, and you choose which data types Overkraft may use in the Health permission screen. You can change this at any time in the Settings app or the Health app.</p>
 <ul>
-<li><strong>What we read:</strong> completed workouts from other apps, heart rate, distance and workout effort. Overkraft shows them with your activities and takes them into account when it plans your next workouts.</li>
-<li><strong>What we write:</strong> workouts you record with Overkraft, and their effort.</li>
-<li><strong>Where it stays:</strong> Health data is used only on your device. We never receive it, never send it to third parties (including the AI coach), never upload it to iCloud ourselves, and never use it for advertising or marketing. Overkraft keeps a copy of the heart rate and effort of its own workouts, and of the workouts it imported from Health, in its storage on your device; like the rest of that storage, it is part of your device backups.</li>
+<li><strong>What we read:</strong> completed workouts from other apps, including Apple’s Workout app, with their heart rate, heart rate recovery, calories, distance and effort. Overkraft shows them with your activities and takes them into account when it plans your next workouts.</li>
+<li><strong>What we write:</strong> only the effort you rate for a workout, if you allow it.</li>
+<li><strong>Where it stays:</strong> Health data is used only on your device. We never receive it, never send it to third parties, never upload it to iCloud ourselves, and never use it for advertising or marketing. Overkraft keeps a copy of this data for its own workouts, and of the workouts it imported from Health, in its storage on your device; like the rest of that storage, it is part of your device backups.</li>
 </ul>
 <h2>Location</h2>
 <p>Overkraft uses your location only if you turn on switching gyms by location and allow it, and only while the app is open. It compares your position with the places you saved for your gyms, so your workout uses the equipment of the gym you are at.</p>
-<p>Your gyms’ saved places stay in the app’s storage on your device. Your location is never sent to us, to the AI coach or to anyone else. If you do not allow location access, you choose your gym yourself and everything else works the same.</p>
-<h2 id="ai-coach">AI coach</h2>
-<p>The AI coach is optional and off until you agree. Before anything is sent, Overkraft shows the notice “Coaching uses AI”, which explains what is sent, where it is stored and for how long; nothing is sent if you choose “Not now”. You can turn coaching off at any time in Overkraft under Settings › Workout preferences › Coaching. The coach is currently available only in test versions.</p>
-<p>When it is on, Overkraft sends a summary of your training to Anthropic, our current AI provider, to adjust your workouts. This can reveal information about your health. Our service provider (processor) is Anthropic Ireland, Limited, under a data processing agreement. Anthropic uses the data to write coaching suggestions for you and to keep its service working and secure. The request goes from your device directly to Anthropic over an encrypted connection; we do not receive its content. If we change the provider, we will update this policy and ask for your consent again before sending any data.</p>
-<div class="scroll"><table>
-<thead><tr><th>Sent to Anthropic</th><th>Never sent</th></tr></thead>
-<tbody>
-<tr><td>Exercise names from Overkraft’s catalog and the muscles they train</td><td>Your name, email address or any account or advertising identifier</td></tr>
-<tr><td>Planned and recent sets, reps and weights</td><td>Workout names, notes or any other text you typed</td></tr>
-<tr><td>How often and how many days ago you trained each muscle and exercise, and which exercises progress or have stalled</td><td>Calendar dates (only “days ago”)</td></tr>
-<tr><td>Your effort ratings, favorite exercises and exercises you want to see less</td><td>Gym names, gym places and your location</td></tr>
-<tr><td>Your training goal, experience, split, days per week and variety preference</td><td>Apple Health data, such as heart rate</td></tr>
-<tr><td>Earlier coach suggestions and whether you kept them, and the app’s language</td><td>Your contacts, photos or other data on your device</td></tr>
-</tbody></table></div>
-<p>The plan that Overkraft sends can reflect other workouts you imported from Apple Health, because those workouts influence the sets and weights it plans; the Health data itself is not sent.</p>
-<ul>
-<li><strong>Genuine app check:</strong> to prove a request comes from a genuine copy of Overkraft, the app uses Apple’s App Attest service, and Anthropic issues a short-lived access token for that installation. This identifies an installation of the app, not you.</li>
-<li><strong>Network data:</strong> like any internet service, Anthropic receives your device’s IP address with each request.</li>
-<li><strong>Anthropic’s use:</strong> under its commercial terms, Anthropic does not use this data to train its models. It deletes requests and answers within 30 days, unless the law requires longer storage or they are needed to enforce its usage policy. If its safety systems flag a request as a violation, Anthropic can keep it for up to 2 years and the related safety scores for up to 7 years. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s retention policy</a>.</li>
-<li><strong>The suggestions</strong> the coach returns are stored in Overkraft on your device.</li>
-</ul>
+<p>Your gyms’ saved places stay in the app’s storage on your device. Your location is never sent to us or to anyone else. If you do not allow location access, you choose your gym yourself and everything else works the same.</p>
 <h2>Purchases, TestFlight and Apple diagnostics</h2>
 <p>These services are run by Apple under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
 <ul>
@@ -84,14 +63,12 @@
 <thead><tr><th>Processing</th><th>Legal basis (GDPR)</th><th>How long it is kept</th></tr></thead>
 <tbody>
 <tr><td>Training, Health and location data on your device</td><td>We do not receive it; it stays under your control</td><td>Until you delete it or the app</td></tr>
-<tr><td>AI coach summaries sent to Anthropic</td><td>Your explicit consent, Art. 6(1)(a) and Art. 9(2)(a) GDPR, as training data can reveal information about your health</td><td>Up to 30 days at Anthropic, longer if flagged or required by law; never stored by us</td></tr>
 <tr><td>TestFlight information and feedback</td><td>Our legitimate interest in testing and improving the app, Art. 6(1)(f) GDPR</td><td>Within 6 months after the beta ends</td></tr>
 <tr><td>Crash reports and app analytics</td><td>Your consent in your device’s settings, given to Apple</td><td>As set by Apple</td></tr>
 </tbody></table></div>
-<p><strong>Transfers outside the EU:</strong> Anthropic stores coach requests in the United States and may process them there and in other countries outside the EU. These transfers are protected by the EU Standard Contractual Clauses, which are part of <a href="https://www.anthropic.com/legal/data-processing-addendum">Anthropic’s data processing addendum</a>. Apple may also process data outside the EU under its own safeguards.</p>
-<p>You can withdraw your consent to the AI coach at any time by turning it off. This does not affect requests sent before.</p>
+<p><strong>Transfers outside the EU:</strong> Apple may process data outside the EU under its own safeguards.</p>
 <h2>Your rights</h2>
-<p>You have the right to access, correct and delete your personal data, to restrict or object to its processing, to receive it in a portable format, and to withdraw consent at any time. Most of your data never leaves your device, so you can view, export and delete it in Overkraft yourself. Because we do not receive coach requests or know who sent them, we usually cannot link a request to you; for data held by Anthropic or Apple, we will help you contact them.</p>
+<p>You have the right to access, correct and delete your personal data, to restrict or object to its processing, to receive it in a portable format, and to withdraw consent at any time. Most of your data never leaves your device, so you can view, export and delete it in Overkraft yourself. For data held by Apple, we will help you contact them.</p>
 <p>To use your rights, email <a href="mailto:info@dacksylabs.com">info@dacksylabs.com</a>. You can also complain to a data protection supervisory authority, in particular in the EU country where you live or work, or to ours: Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW).</p>
 <h2>Children</h2>
 <p>Overkraft is not intended for children under 16. We do not knowingly process children’s data.</p>
