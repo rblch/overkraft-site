@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Only the homepage: Support, Privacy and Impressum are noindex. -->
+<!-- Only the home pages: Support, Privacy and Impressum are noindex. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://overkraft.com/</loc></url>
+  <url><loc>https://overkraft.com/de/</loc></url>
 </urlset>
