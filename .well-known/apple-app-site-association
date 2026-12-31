@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["UH59YT92DW.com.overkraft.app"],
+        "components": [
+          { "/": "/w", "#": "?*", "comment": "A shared workout" },
+          { "/": "/e", "#": "?*", "comment": "A shared exercise" }
+        ]
+      }
+    ]
+  }
+}

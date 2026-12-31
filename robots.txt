@@ -1,9 +1,9 @@
-# Search engines may fetch every page: Support, Privacy and Impressum carry a
+# Search engines may fetch every page: Support, Privacy, Impressum and the share pages carry a
 # noindex tag, which only works if they can read it. Do not disallow them here.
 User-agent: *
 Allow: /
 
-# AI crawlers and Impressum collectors: keep out of Support, Privacy and Impressum.
+# AI crawlers and Impressum collectors: keep out of Support, Privacy, Impressum and the share pages.
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -60,5 +60,9 @@ Disallow: /privacy
 Disallow: /impressum
 Disallow: /de/support
 Disallow: /de/privacy
+Disallow: /w$
+Disallow: /w.html
+Disallow: /e$
+Disallow: /e.html
 
 Sitemap: https://overkraft.com/sitemap.xml
